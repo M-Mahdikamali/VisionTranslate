@@ -2,7 +2,7 @@
 
 ## Overview
 
-This repository implements a multi-stage pipeline for translating Spanish PDF documents into English while preserving the original layout as closely as possible. The project combines OCR, LLM-based translation, image processing, font matching, inpainting, and PDF editing
+This repository implements a multi-stage pipeline for translating Spanish PDF documents into English while preserving the original layout as closely as possible. The project combines OCR, LLM-based translation, image processing, font matching, inpainting, and PDF editing.
 
 ---
 
